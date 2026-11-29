@@ -1,6 +1,6 @@
 cask "moody-dimmer" do
-  version "1.4.0"
-  sha256 "8927cc5c81a81ac1120734b45999e73fb45fe87744346e7563a29a0d52449ee2"
+  version "1.5.0"
+  sha256 "ae865f807bc964cc5563728aed193c4731ce422db653c8da73d6addcdb1e2faa"
 
   url "https://github.com/roman1kuz/MoodyDimmer/releases/download/v#{version}/MoodyDimmer-#{version}.dmg"
   name "Moody Dimmer"
